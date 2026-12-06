@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+
+1. [INCOME] | Amount: 500.00 USD (43500.00 KGS) | Note: Uncategorized
+2. [EXPENSE] | Amount: 200.00 KGS (200.00 KGS) | Note: Uncategorized
+3. [INCOME] | Amount: 100.00 EUR (9500.00 KGS) | Note: Uncategorized
+4. [EXPENSE] | Amount: 50.00 RUB (47.50 KGS) | Note: Uncategorized
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 53000.00 KGS
+Total Outcome: 247.50 KGS
+Net Balance: +52,752.50 KGS
+Skipped/Flagged Entries: 0

@@ -1,0 +1,13 @@
+=== PARSED TRANSACTIONS ===
+
+1. [EXPENSE] | Amount: 4.50 USD (391.50 KGS) | Note: Coffee
+2. [EXPENSE] | Amount: 3500.00 KGS (3500.00 KGS) | Note: internet
+3. [EXPENSE] | Amount: 2500.00 KGS (2500.00 KGS) | Note: groceries
+4. [INCOME] | Amount: 8500.00 KGS (8500.00 KGS) | Note: Freelance
+5. [INCOME] | Amount: 100.00 EUR (9500.00 KGS) | Note: Uncategorized
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 18000.00 KGS
+Total Outcome: 6391.50 KGS
+Net Balance: +11,608.50 KGS
+Skipped/Flagged Entries: 0

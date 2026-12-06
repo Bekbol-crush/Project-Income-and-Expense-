@@ -1,0 +1,14 @@
+=== PARSED TRANSACTIONS ===
+
+1. [INCOME] | Amount: 500.00 USD (43500.00 KGS) | Note: salary
+2. [EXPENSE] | Amount: 100.00 KGS (100.00 KGS) | Note: food
+3. [UNKNOWN] | Amount: INVALID ??? (INVALID KGS) | Note: Unknown [Warning: Missing or invalid amount] [Warning: Missing currency] [Warning: Missing transaction type]
+4. [INCOME] | Amount: 200.00 EUR (19000.00 KGS) | Note: Bonus
+5. [UNKNOWN] | Amount: 100.00 ??? (INVALID KGS) | Note: Transfer [Warning: Missing currency] [Warning: Missing transaction type]
+6. [EXPENSE] | Amount: 5.00 USD (435.00 KGS) | Note: Coffee
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 62500.00 KGS
+Total Outcome: 535.00 KGS
+Net Balance: +61,965.00 KGS
+Skipped/Flagged Entries: 2
